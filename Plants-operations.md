@@ -21,6 +21,6 @@ Use this operation when you wish to create a new User-Plant based on existing Pu
 
 ### User-Plant operations
 
-1. Brand new User-Plant can be created using "Add Plant" menu item.
+1. [Brand new User-Plant can be created using "Add Plant" menu item.](https://github.com/slaxor505/OpenPlantbook-client/wiki/How-to-add-a-new-Plant)
 2. You can modify own User-Plants in "My Plants" menu item.
 3. You can clone/use as template other users' User-Plants to create own new User-Plant. This can be done using "Browse DB" menu item and selecting "User" radio button. Then use corresponding "Clone" button within list of found plants.
