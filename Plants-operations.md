@@ -8,7 +8,7 @@
 
 ## Operations
 
-### Public-Plant operations:
+### Public-Plant operations
 
 1. Modification.
 The operation available in "Browse DB" menu item. Then use corresponding "Modify" button in the list of found plants.
@@ -19,7 +19,7 @@ Use this operation when:
 2. (**NOT IMPLEMENTED**) Use as template.
 Use this operation when you wish to create a new User-Plant based on existing Public-Plant. In this case, you will be modifying "Scientific name" of the plant and then new Plant-ID (PID) will be generated for the new User-Plant.
 
-### User-Plant operations:
+### User-Plant operations
 
 1. Brand new User-Plant can be created using "Add Plant" menu item.
 2. You can modify own User-Plants in "My Plants" menu item.
