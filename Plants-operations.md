@@ -1,3 +1,5 @@
+(OUTDATED as the docs for pre-2024-12 release. NEW DOCS ARE COMING SOON)
+
 ## Definitions
 
 * Public-Plant - a plant in Public Database which cannot be directly modified by a user. A Public-Plant is visible to all users.
