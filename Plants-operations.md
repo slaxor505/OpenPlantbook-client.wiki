@@ -23,7 +23,7 @@ plant
 operation button on the right side of the list of found plants.
 You can edit or copy (use as template) a Public-Plant. The new/modified plant will be saved in "My Plants".
 
-1. Edit
+#### Edit
 
 **NOTE:** Edit operation does not allow modification of "Scientific name" of the plant.
 
@@ -32,7 +32,7 @@ Use this operation when:
 * (**NOT IMPLEMENTED**) You would like to add new alias or name in your local language.
 * You would like to add new information or a new image for the plant.
 
-2. Copy
+#### Copy
    Use this operation when:
 
 * You wish to create a new plant based on existing Public-Plant (use as template)
@@ -52,20 +52,34 @@ plants.
 Own plant operations are available in "My Plants" menu item. You can copy, edit and delete your own plant by using
 corresponding button on the right side of the list of your plant. To create a new User-Plant use "Add Plant" menu item.
 
-1. Create.
+#### Create
    Use this operation when you would like to create a new
    User-Plant. [You can create by using "Add Plant" menu item.](/How-to-add-a-new-Plant.md)
 
-1. Copy.
+#### Copy
    Use this operation when would like to use your own plant as template for a new one.
    You have to modify "Scientific name" of the plant because only unique Plant-IDs (for a user) are allowed in the
    database.
 
-1. Edit.
+#### Link
+
+This is special operation is available only when you are copying someone else's User-Plant. This operation is to address
+a limitation in the Home-Assistant integration which only allow to add Public-Plants or own User-Plants to the HASS. So,
+if you need to add someone else's User-Plant to the HASS you have to use Copy operation (in Open Plantbook UI) in
+"Browse DB" and then Link (radio button) operation in the "Copy User-Plant" UI form.
+This operation creates a link to the User-Plant in "My Plants" and allows to add it to the HASS. All modifications of
+the original linked plant will be reflected in the HASS and in My Plants. The linked plants cannot be edited and read
+only.
+
+**P.S.** You can also simply Copy someone else's User-Plant, but you have to modify any field of the plant (simple
+duplicates are not allowed to keep database in order). If you have no intention to modify the plant then please use Link
+operation.
+
+#### Edit
    Use this operation when you would like to modify your own User-Plant. You can change any field of the plant except
    "Scientific name".
 
-1. Delete.
+#### Delete
    Use this operation when you would like to remove your own User-Plant from the database.
 
 ### Other User-Plant operations
@@ -74,7 +88,7 @@ You can find other users' User-Plants in "Browse DB" menu item by
 selecting "User" radio button. Then use corresponding to a plant operation button on the right side of the list of found
 plants.
 
-1. Copy.
+#### Copy
    Use this operation when you would like to correct or add information to someone else's plant or use the plant as
    template for a new plant.
    You have to modify "Scientific name" of the plant because 
