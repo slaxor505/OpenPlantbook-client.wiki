@@ -1,4 +1,4 @@
-#### Definitions
+### Definitions
 A Common Name is an alternate, language-specific name for a plant (for example, `Snake plant` in `en`, `Espada-de-São-Jorge` in `pt`).
 
 ---
