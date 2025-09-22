@@ -82,10 +82,29 @@ operation.
 #### Delete
    Use this operation when you would like to remove your own User-Plant from the database.
 
-### Common Names
-Coming soon
+#### Managing Common Names
 
-### Other User-Plant operations
+For Public plants:
+- Navigate to:
+  - Browse plants: /browse-db/
+- Add a common name to a public plant:
+  - From the search results table, click the “+” button (Add a new common name) next to the plant.
+  - You will be taken to the Add Common Name page for that plant.
+  - Enter the Common Name.
+  - Choose the Language from the dropdown (supports many languages).
+  - Suggestions will appear under the Common Name field as you type (3+ characters). Clicking a suggestion will auto-fill the name and language.
+  - Click Save. If the common name already exists in that language for this plant, you will see an error message.
+  - On success, you will be redirected back to the plant details page and see a success message.
+- Viewing existing common names:
+  - On the Add Common Name page, you can see a table of Existing Common Names for that plant.
+  - In Browse Plants results:
+    - For public plants: Other Common Names column lists the attached common names.
+    - For user plants (or My Plants): If no direct common names exist on the user plant, the UI shows the public plant’s common names (with an indicator “from Public plant”).
+
+For User-Plants:
+
+
+### Other users' User-Plant operations
 
 You can find other users' User-Plants in "Browse DB" menu item by
 selecting "User" radio button. Then use corresponding to a plant operation button on the right side of the list of found
@@ -94,5 +113,5 @@ plants.
 #### Copy
    Use this operation when you would like to correct or add information to someone else's plant or use the plant as
    template for a new plant.
-   You have to modify "Scientific name" of the plant because 
+
 
