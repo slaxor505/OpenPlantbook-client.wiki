@@ -82,6 +82,9 @@ operation.
 #### Delete
    Use this operation when you would like to remove your own User-Plant from the database.
 
+### Common Names
+Coming soon
+
 ### Other User-Plant operations
 
 You can find other users' User-Plants in "Browse DB" menu item by
